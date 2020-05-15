@@ -1,7 +1,6 @@
 
 
 ## Tutorials on Basic Tools/Techniques
-  * [Create a Linux VM](CreateLinuxVM)
   * [Networking in a Linux VM](NetworkingLinuxVM)
   * [Tcl for Vivado](TclVivado)
   * [Python Virtual Environments](PythonVirtualEnvironments)
