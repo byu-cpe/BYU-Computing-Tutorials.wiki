@@ -35,7 +35,7 @@ Using the above you can also easily log into the remote machine as in ``ssh remo
 
 When you clone a Github.com repository, instead of using the https:// link, use the clone command with a URL in this format:
 
-    git clone git@github.com:byuccl/<repo_name>.git 
+    git clone git@github.com:byu-cpe/<repo_name>.git 
 
 If it helps, on Github.com, when you click the green Clone button, a hyperlink will appear titled "Use SSH".  Click this, and the repo URL will change to the format above (see image below).
 
@@ -43,7 +43,7 @@ If it helps, on Github.com, when you click the green Clone button, a hyperlink w
 
 If you already have a repo cloned, you can change the URL using this command:
 
-    git remote set-url origin git@github.com:byuccl/<repo_name>.git 
+    git remote set-url origin git@github.com:byu-cpe/<repo_name>.git 
 
 In order to have the git repo work with a SSH remote, you need to register your public key with Github.com.  On Github, go to your **Account Settings** (_This is not the repo settings.  Your SSH key is associated with your account, not with an individual repo_).
 

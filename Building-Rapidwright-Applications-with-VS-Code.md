@@ -31,7 +31,7 @@ git checkout v2018.3.2-beta
 ```
 export RAPIDWRIGHT_PATH=/mnt/c/Users/Jeff/rapidwright
 ```
-2. Navigate to the example project in this repo (https://github.com/byuccl/FPGA-Tutorials/tree/master/rapidwright_example)
+2. Navigate to the example project in this repo (https://github.com/byu-cpe/BYU-Computing-Tutorials/tree/master/rapidwright_example)
 
 3. You can then build the project using `gradle build` and run the class using `gradle run`.
 
@@ -51,4 +51,4 @@ dependencies {
     * After you run the commands, they will be available through VSCode tasks: _F1->Tasks: Run Task->gradle: run_
   * With VSCode correctly parsing your Gradle build, you will also be able to run and debug your code directly from VSCode:
 
-![](https://github.com/byuccl/FPGA-Tutorials/raw/master/rapidwright_example/image.png)
+![](https://github.com/byu-cpe/BYU-Computing-Tutorials/raw/master/rapidwright_example/image.png)

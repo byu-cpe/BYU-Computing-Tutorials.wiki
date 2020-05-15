@@ -18,7 +18,7 @@
 
 ## Running Software on the ARM Processor
 ### Bare Metal
-  * [[https://github.com/byuccl/FPGA-Tutorials/blob/master/vivado-sdk-hls/vivado_tutorial.pdf]]  This tutorial describes setting up a basic ARM processor project in Vivado, and then importing it into the Xilinx SDK in order to run a "Hello World" application.  The tutorial also describes adding an HLS IP to your Vivado project, and interacting with it from the SDK software.
+  * [[https://github.com/byu-cpe/BYU-Computing-Tutorials/blob/master/vivado-sdk-hls/vivado_tutorial.pdf]]  This tutorial describes setting up a basic ARM processor project in Vivado, and then importing it into the Xilinx SDK in order to run a "Hello World" application.  The tutorial also describes adding an HLS IP to your Vivado project, and interacting with it from the SDK software.
 
 ### Running Linux
   * [[Setting up and connecting to a PYNQ-based board|pynq_board_setup]]
@@ -35,6 +35,6 @@
     * [[Linux Platform Devices and the Device Tree|http://linux427.groups.et.byu.net/wiki/doku.php?id=linux_dt]]
 
 ### Creating custom Linux Images
-  * [[Creating a custom Linux image for the Ultra96 board|https://github.com/byuccl/FPGA-Tutorials/blob/master/create_linux_image_for_ultra96/ULTRA96_Custom_Linux_Image.pdf]]
-  * [[Creating a custom Linux image for the UltraZed board|https://github.com/byuccl/FPGA-Tutorials/blob/master/create_linux_image_for_ultrazed/ultrazed_petalinux_tutorial.pdf]]
+  * [[Creating a custom Linux image for the Ultra96 board|https://github.com/byu-cpe/BYU-Computing-Tutorials/blob/master/create_linux_image_for_ultra96/ULTRA96_Custom_Linux_Image.pdf]]
+  * [[Creating a custom Linux image for the UltraZed board|https://github.com/byu-cpe/BYU-Computing-Tutorials/blob/master/create_linux_image_for_ultrazed/ultrazed_petalinux_tutorial.pdf]]
 
