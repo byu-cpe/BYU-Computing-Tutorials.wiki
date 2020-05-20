@@ -9,6 +9,7 @@
   * [Races in Testbenches](RacesInTestbenches)
   * [Tutorial on 'make'](MakeTutorial)
   * [Vivado 2017.2 on Ubuntu 20.04 LTS](Vivado2017.2onUbuntu20.04LTS)
+  * [Tutorial on 'Travis CI'](TravisTutorial)
 
 ## Lab/Computer Setup
   * [[What Operating System should I use?|os]]
