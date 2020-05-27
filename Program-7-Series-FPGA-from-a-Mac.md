@@ -22,6 +22,7 @@ init
 puts [irscan xc7.tap 0x09]
 puts [drscan xc7.tap 32 0]  
 
+puts "Programming FPGA..."
 pld load 0 stopwatch_top.bit
 exit
 ```
