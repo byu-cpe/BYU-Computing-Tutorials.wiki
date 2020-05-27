@@ -20,21 +20,8 @@ source [find cpld/jtagspi.cfg]
 init
 
 puts [irscan xc7.tap 0x09]
+puts [drscan xc7.tap 32 0]  
 
-set xc7a35t "0362D093"
-set xc7a100t "13631093"
-set code [drscan xc7.tap 32 0]  
-puts $code
-
-if { $code == $xc7a35t} {
-    puts "The board has an xc7a35t"
-}
-
-if { $code == $xc7a100t} {
-    puts "The board has an xc7a100t"
-}
-
-puts "Programming..."
 pld load 0 stopwatch_top.bit
 exit
 ```
