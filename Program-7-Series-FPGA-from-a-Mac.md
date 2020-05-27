@@ -40,3 +40,5 @@ exit
 ```
 1. Change the bitfile name at the bottom of the .cfg file
 1. Run `openocd -f 7series.cfg`.  If the "Done" LED on the board goes on it worked.  If not, it didn't.
+1. This can obviously be adapted for other parts, the 2 that are printed out in the code are just samples.
+1. This will work with parts that use the same JTAG setup as these boards but not necessarily for others.  For example, it will not work with a Pynq board due to a different setup.
