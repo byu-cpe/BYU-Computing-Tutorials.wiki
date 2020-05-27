@@ -15,6 +15,7 @@
   * [[What Operating System should I use?|os]]
   * [[How do I connect to my machine in the lab remotely?|remote access]]
   * [[Installing Vivado/Vitis|Installing Vitis and Vivado]]
+  * [[Program 7 Series FPGA from a Mac|Program 7 Series FPGA from a Mac]]
 
 ## Running Software on the ARM Processor
 ### Bare Metal
