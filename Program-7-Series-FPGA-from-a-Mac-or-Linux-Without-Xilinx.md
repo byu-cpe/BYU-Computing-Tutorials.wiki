@@ -33,7 +33,7 @@ exit
 1. Run `openocd -f 7series.cfg`.  If the "Done" LED on the board goes on, it worked.  If not, it didn't.
 
 ## Other
-This will work with parts that use the same JTAG setup as these boards but not necessarily for others.  For example, it will not work with a Pynq board due to a different setup.
+This will work with parts that use the same JTAG setup as these boards but not necessarily for others.  For example, it has been tested on an Arty board, a Basys3 board, and a NEXYS4 DDR board.  It will not work with a Pynq board due to a different setup.
 
 ## Alternate, More Flexible Way To Program Board
 Rather than have to hard code the name of your bitfile into the 7series.cfg file, you can use an environment variable to point to the bitfile.
