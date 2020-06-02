@@ -29,7 +29,7 @@ exit
 ```
 
 ## Programming the FPGA
-1. Change the bitfile name at the bottom of the .cfg file
+1. Change the bitfile name at the bottom of the .cfg file to match your bitfile name.
 1. Run `openocd -f 7series.cfg`.  If the "Done" LED on the board goes on, it worked.  If not, it didn't.
 
 ## Other
