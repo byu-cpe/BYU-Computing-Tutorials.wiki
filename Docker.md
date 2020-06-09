@@ -1,0 +1,1 @@
+On June 8, 2020, Professor Phil Lundrigan gave a presentation on Docker.  Watch here: [[https://byu.zoom.us/rec/share/_tN-Epze1TNIW6Pm-nD6BII5JILqeaa8hyIb__BYmBokZFaroQepILEiK4vh_tgI]] Password: 9K$1F016 
