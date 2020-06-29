@@ -12,6 +12,7 @@
   * [Tutorial on 'Travis CI'](TravisTutorial)
   * [Tutorial on Docker](Docker)
   * [Screenshots of Python Tutorials](ScreenshotsPythonTutorials)
+  * [Conda Tutorial](CondaTutorial)
 
 ## Lab/Computer Setup
   * [What Operating System should I use?](os)
