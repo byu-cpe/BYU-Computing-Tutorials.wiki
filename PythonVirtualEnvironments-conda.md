@@ -13,9 +13,9 @@ Anaconda is the full name, and miniconda is the same thing, but without a gui op
 However, it has all of the same functionality available through the command line. 
 Miniconda is also a smaller download as anaconda comes with lots of packages, whereas miniconda only downloads necessary packages, and then you can download any further packages on your own.
 
-![conda](images/Conda-4.jpg)
+![conda](images/conda-4.jpg)
 
-![conda](images/Conda-3.png)
+![conda](images/conda-3.png)
 
 This image comes from a [video by Academind](https://www.youtube.com/watch?v=23aQdrS58e0). It is one of many tutorials covering conda. This image may help you understand the benefits of conda. You can acheive essentially the same things with virtualenv and pip, but conda has proven for me to be much easier to understand and navigate.
 
@@ -531,8 +531,8 @@ Cheatsheet: https://docs.conda.io/projects/conda/en/latest/user-guide/cheatsheet
 
 My 2-Slide Powerpoint Presentation: 
 
-![pres-1](images/Conda-1.jpg)
+![pres-1](images/conda-1.jpg)
 
-![pres-2](images/Conda-2.jpg)
+![pres-2](images/conda-2.jpg)
 
 See Conda Presentation by Ryan Johnson (covering what is shown on this page): [Conda Presentation](CondaTutorial)
