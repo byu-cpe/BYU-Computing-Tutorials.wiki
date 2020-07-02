@@ -3,7 +3,8 @@
 ## Tutorials on Basic Tools/Techniques
   * [Networking in a Linux VM](NetworkingLinuxVM)
   * [Tcl for Vivado](TclVivado)
-  * [Python Virtual Environments](PythonVirtualEnvironments)
+  * [Python Virtual Environments - virtualenv](PythonVirtualEnvironments-virtualenv)
+  * [Python Virtual Environments - conda](PythonVirtualEnvironments-conda)
   * [SSH Keys](SShKeys)
   * [SystemVerilog Testbenches - An Alternative to Tcl](SVTestbenches)
   * [Races in Testbenches](RacesInTestbenches)

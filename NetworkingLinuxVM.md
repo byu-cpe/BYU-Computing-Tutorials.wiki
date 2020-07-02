@@ -23,6 +23,11 @@ will print out the network interfaces and their addresses that are active and op
 
 The interface ens33 is the interface used to get out and has the address 192.168.52.140.  Interface lo is just the local loopback and will not get you connected to anything outside your machine (it will always be there).
 
+>If you just want to see the ip address of your linux, there is an even easier way to do this. Just execute: 
+>```
+>hostname -I
+>```
+
 ## Network Is Not Available
 This is a problem that occurs from time to time - you go to use the network and you can't get through.  So, you do a "ip addr" and it only shows one network interface like this:
 
