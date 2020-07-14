@@ -1,0 +1,1 @@
+On July 6, 2020 Prof. Wirthlin gave a presentation on ReadTheDocs.  You can find the videos here as [part A](videos/readTheDocs_a.mp4) and as [part B](videos/readTheDocs_b.mp4).
