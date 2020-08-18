@@ -500,7 +500,6 @@ dependencies:
 ```
 
 This file is very short and simple, it gives a name for the environment, list channels from which to access the dependencies and gives some more packages to install through the file `requirements.txt`, shown below:
-
 ```
 terminaltables
 asciitable
@@ -518,7 +517,6 @@ git+https://github.com/SymbiFlow/prjxray.git#egg=prjxray
 git+https://github.com/SymbiFlow/edalize.git@symbiflow#egg=edalize
 git+https://github.com/SymbiFlow/symbiflow-xc-fasm2bels.git#egg=symbiflow-xc-fasm2bels
 ```
-
 ***
 
 ### For More Information/Help:
@@ -536,3 +534,6 @@ My 2-Slide Powerpoint Presentation:
 ![pres-2](images/Conda-2.jpg)
 
 See Conda Presentation by Ryan Johnson (covering what is shown on this page): [Conda Presentation](CondaTutorial)
+
+----------------------------------
+Initially created by Ryan Johnson, July 2020.

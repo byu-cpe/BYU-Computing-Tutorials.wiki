@@ -41,7 +41,7 @@ This is a problem that occurs from time to time - you go to use the network and 
 ```
 A reboot always seems to fix it.
 
-### A Possible Fix
+### Another Possible Fix
 According to [this website](https://superuser.com/questions/1368061/ubuntu-vm-no-network-interface-no-ui), 
 add the following to the file /etc/network/interfaces:
 ```
