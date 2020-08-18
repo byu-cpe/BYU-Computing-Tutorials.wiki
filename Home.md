@@ -15,6 +15,7 @@
   * [Screenshots of Python Tutorials](ScreenshotsPythonTutorials)
   * [Conda Tutorial](CondaTutorial)
   * [ReadTheDocs Tutorial](ReadTheDocsTutorial)
+  * [GitHub Contribution Best Practices](ContributionBestPractices)
 
 ## Lab/Computer Setup
   * [What Operating System should I use?](os)

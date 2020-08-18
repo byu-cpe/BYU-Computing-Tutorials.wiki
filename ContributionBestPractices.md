@@ -1,10 +1,12 @@
+This document outlines some of the basic functionalities of GitHub, and how best to approach contributing to an open-source project. This document has SymbiFlow specifically in mind, but can be applied to any GitHub repository.
+
 ## Pull Requests
 Pull requests are changes in the code of an open-source project being submitted to the project developers. If the changes are approved and pass tests, they can be merged by developers into the project. If you know you have something meaningful to contribute to a project, it would be a great idea to submit a pull request. 
 
 ## How to submit a PR (Pull Request)
 **1.** Go to the repository you would like to contibute to in GitHub and click the 'Fork' button in the top right corner.
 
-![pullRequests-1](Ryan2020/pullRequests-1.png)
+![pullRequests-1](images/pullRequests-1.png)
 
 **2.** Clone your forked repository locally. Then, make a new branch. Checkout that branch and make the desired changes. An example might be:
 ```
@@ -20,9 +22,9 @@ git commit --signoff myFile -m "Commit message"
 
 **4.** Once you've committed the changes you would like to your repo in GitHub (`git push`), click on the 'Compare' button, and from there you will see the green button 'Create Pull Request'. See the pictures below, but remember not to use your master branch like I did. Better to make a branch with a specific name for your changes (see [Contribution Best Practices](#Important-Best-Practices-for-Contributions) below).
 
-![pullRequests-2](Ryan2020/pullRequests-2.png)
+![pullRequests-2](images/pullRequests-2.png)
 
-![pullRequests-3](Ryan2020/pullRequests-3.png)
+![pullRequests-3](images/pullRequests-3.png)
 
 **5.** Give the pull request a good title and description, and submit. Finally, work with the repository members to clear up any issues and once the pull looks good, a developer will merge it.
 ***
@@ -83,7 +85,7 @@ One of the best features of the issue is that they can be linked to a pull reque
 
 **2.** Click on the green 'New Issue' button. Specify a title and write a description of the issue.
 
-![pullRequests-4](Ryan2020/pullRequests-4.png)
+![pullRequests-4](images/pullRequests-4.png)
 
 **3.** To attach an issue to a pull request, you simply need to reference the issue in the description of the pull request with one of the key words below followed by "#\<issue-number>"
 ```
