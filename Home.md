@@ -9,6 +9,7 @@
   * [SystemVerilog Testbenches - An Alternative to Tcl](SVTestbenches)
   * [Races in Testbenches](RacesInTestbenches)
   * [Tutorial on 'make'](MakeTutorial)
+  * [Tutorial on 'git'](GitTutorial)
   * [Vivado 2017.2 on Ubuntu 20.04 LTS](Vivado2017.2onUbuntu20.04LTS)
   * [Tutorial on 'Travis CI'](TravisTutorial)
   * [Tutorial on Docker](Docker)
