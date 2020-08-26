@@ -1,4 +1,4 @@
-Thanks to Andy Wilson for providing the needed info.
+Thanks to Andy Wilson for providing a number of the details required to do this.
 
 # Install
 1. If on a Mac do: `brew install openocd`
