@@ -2,7 +2,7 @@ Thanks to Andy Wilson for providing a number of the details required to do this.
 
 # Install
 1. If on a Mac do: `brew install openocd`.
-  * This assumes you already have brew installed on your Mac.  Brew is a package manager which simplifies installing outside packages on your Mac.  If you don't have it, the webpage `brew.sh` has a good introduction on how to add brew to your machine.  
+  * This assumes you already have brew installed on your Mac.  Brew is a package manager which simplifies installing outside packages on your Mac.  If you don't have it, the webpage `brew.sh` has a good introduction on how to add brew to your machine.  It is a one-liner to install.
   * This also assume you now about the Mac terminal (which is built in).  It is an application in the "Utilities" section of your "Applications" area.  It will provide an interactive terminal you can type commands into.  You will first use the terminal to install brew in the step above and then you will use it in the top step to install openocd.
 1. If on Linux you only need to do: `sudo apt install openocd`
 1. Put the following into a file in the directory you want to be working in.   Call the file `7series.cfg`.
