@@ -37,7 +37,7 @@ exit
 ```
 
 ## Programming the FPGA
-1. First, you will need a bitfile.  There are some on the 220 Lab Web Page you could use for this.  For example, in Lab 1 on that page, there is a bitfile provided that you use for one of the experiments.  You could grab that and put it into your directory (only works if you are using a Basys3 board).
+1. First, you will need a bitfile.  
 1. Change the bitfile name at the bottom of the .cfg file to match your bitfile name you wrote in the step above.
 1. Run `openocd -f 7series.cfg`.  If the "Done" LED on the board goes on, it worked.  If not, it didn't.  However, even ifthe bitfile didn't program correctly, the feedback from 
 
