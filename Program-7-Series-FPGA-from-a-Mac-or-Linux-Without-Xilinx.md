@@ -1,9 +1,11 @@
 Thanks to Andy Wilson for providing a number of the details required to do this.
 
 # Install
-1. If on a Mac do: `brew install openocd`
-1. If on Linux do: `sudo apt install openocd`
-1. Put the following file into your directory:
+1. If on a Mac do: `brew install openocd`.
+  * This assumes you already have brew installed on your Mac.  Brew is a package manager which simplifies installing outside packages on your Mac.  If you don't have it, the webpage `brew.sh` has a good introduction on how to add brew to your machine.  
+  * This also assume you now about the Mac terminal (which is built in).  It is an application in the "Utilities" section of your "Applications" area.  It will provide an interactive terminal you can type commands into.  You will first use the terminal to install brew in the step above and then you will use it in the top step to install openocd.
+1. If on Linux you only need to do: `sudo apt install openocd`
+1. Put the following into a file in the directory you want to be working in.   Call the file `7series.cfg`.
 ```
 # File: 7series.cfg
 interface ftdi
@@ -29,7 +31,8 @@ exit
 ```
 
 ## Programming the FPGA
-1. Change the bitfile name at the bottom of the .cfg file to match your bitfile name.
+1. First, you will need a bitfile.  There are some on the 220 wiki you could use for this.  For example, in Lab 1 on  that page, there is a bitfile provided that you use for one of the experiments.  You could grab that and put it into your directory (only works if you are using a Basys3 board).
+1. Change the bitfile name at the bottom of the .cfg file to match your bitfile name you wrote in the step above.
 1. Run `openocd -f 7series.cfg`.  If the "Done" LED on the board goes on, it worked.  If not, it didn't.
 
 ## Other
