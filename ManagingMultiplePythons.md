@@ -2,7 +2,9 @@ The python language comes with Linux and your particular Linux kernel will depen
 
 The proper way to have multiple version that can coexist is to use update-alternatives.  
 
-Assume you have 3 versions of python installed.  Run these commands (just once):
+Assume you have 3 versions of python installed.  
+
+Now, run these commands (just once):
 ``` 
 sudo update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.6 1
 sudo update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.7 2
@@ -14,4 +16,4 @@ You can then run
 ``` 
 sudo update-alternatives --config python3
 ```
-To pick what version of python3 to use in your system.  By default it will be on (auto) mode where it picks the highest priority.  But you can switch and then switch back later if you need to.
+to pick what version of python3 to use in your system.  By default it will be on (auto) mode where it picks the highest priority.  But you can switch and then switch back later if you need to.
