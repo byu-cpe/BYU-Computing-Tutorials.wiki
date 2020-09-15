@@ -5,6 +5,7 @@
   * [Tcl for Vivado](TclVivado)
   * [Python Virtual Environments - virtualenv](PythonVirtualEnvironments-virtualenv)
   * [Python Virtual Environments - conda](PythonVirtualEnvironments-conda)
+  * [Managing Multiple Pythons on Your Machine](ManagingMultiplePythons)
   * [SSH Keys](SShKeys)
   * [SystemVerilog Testbenches - An Alternative to Tcl](SVTestbenches)
   * [Races in Testbenches](RacesInTestbenches)
