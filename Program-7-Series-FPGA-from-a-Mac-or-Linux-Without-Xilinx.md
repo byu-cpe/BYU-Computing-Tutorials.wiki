@@ -71,8 +71,10 @@ pld load 0 ${::env(BITSTREAM)}
 exit
 ```
 1. Now, set the environment variable called `BITSTREAM` to be the name of your .bit file: 
+
 ```export BITSTREAM=stopwatch_top.bit```
-1. Program the board as above.
+
+2. Program the board as above.
 
 
 
