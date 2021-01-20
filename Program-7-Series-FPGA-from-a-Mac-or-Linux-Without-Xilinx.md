@@ -11,9 +11,9 @@ Thanks to Andy Wilson for providing a number of the details required to do this.
 If on Linux you only need to do: `sudo apt install openocd` (which you type into a shell window).
 
 ## Continuing On After the Above
-Put the following into a file in the directory you want to be working in.   Call the file `7series.cfg`.
+Put the following into a file in the directory you want to be working in.   Call the file `7series.txt`.
 ```
-# File: 7series.cfg
+# File: 7series.txt
 interface ftdi
 ftdi_device_desc "Digilent USB Device"
 ftdi_vid_pid 0x0403 0x6010
@@ -38,17 +38,17 @@ exit
 
 ## Programming the FPGA
 1. First, you will need a bitfile.  
-1. Change the bitfile name at the bottom of the .cfg file to match your bitfile name you wrote in the step above.
-1. Run `openocd -f 7series.cfg`.  If the "Done" LED on the board goes on, it worked.  If not, it didn't.  However, even ifthe bitfile didn't program correctly, the feedback from 
+1. Change the bitfile name at the bottom of the .txt file to match your bitfile name you wrote in the step above.
+1. Run `openocd -f 7series.txt`.  If the "Done" LED on the board goes on, it worked.  If not, it didn't.  However, even ifthe bitfile didn't program correctly, the feedback from 
 
 ## Other
 This will work with parts that use the same JTAG setup as these boards but not necessarily for others.  For example, it has been tested on an Arty board, a Basys3 board, and a NEXYS4 DDR board.  It will not work with a Pynq board due to a different setup.
 
 ## Alternate, More Flexible Way To Program Board
-Rather than have to hard code the name of your bitfile into the 7series.cfg file, you can use an environment variable to point to the bitfile.
+Rather than have to hard code the name of your bitfile into the 7series.txt file, you can use an environment variable to point to the bitfile.
 1. Put this into your directory:
 ```
-# File: 7series.cfg
+# File: 7series.txt
 interface ftdi
 ftdi_device_desc "Digilent USB Device"
 ftdi_vid_pid 0x0403 0x6010
