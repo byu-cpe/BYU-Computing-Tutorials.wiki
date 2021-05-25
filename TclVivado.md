@@ -209,7 +209,18 @@ You can filter what you get.  Here is what get_cells returns, then after that, i
     Vivado% get_cells c*
     cin_IBUF_inst cout_OBUF_inst cout_OBUF_inst_i_1
 
-The code fragment above shows how to loop across the elements of a list:
+When you do a command like get_cells, you can specify you want all the cells inside some other object.  This is how you would get the 
+sites inside a specified tile:
+
+    get_sites -of [get_tiles CLBLL_L_X5Y23]
+
+and, to assign that to a variable you would do:
+
+    set mysite [get_sites -of [get_tiles CLBLL_L_X5Y23]] 
+
+There are lots of other filtering and modification options available - see the Xilinx Tcl reference for more information. 
+
+Lists are used a lot in Tcl.  The code fragment below shows how to loop across the elements of a list:
 
     foreach cell [get_cells -hierarchical]  {
         dict lappend cell_dictionary [get_property PRIMITIVE_GROUP $cell] $cell
@@ -217,8 +228,13 @@ The code fragment above shows how to loop across the elements of a list:
 
 And, that code shows how to use other data structures such as a dictionary (dict).
 
+Here is a way to print out the sites in a tile:
+
+    foreach s [get_sites -of [get_tiles CLBLL_L_X5Y23]] {
+        puts "Site: $s"
+
 ## Properties
-Everything in Vivado has properties. Above, we saw how to get the TOP property associated with the current design.  Here is an example of how to see all the properties associated with a cell:
+Everything in Vivado has properties (cells, tiles sites, pins, ...). Above, we saw how to get the TOP property associated with the current design.  Here is an example of how to see all the properties associated with a cell:
 
 
     Vivado% report_property [get_cells a_IBUF_inst]
@@ -248,14 +264,18 @@ Everything in Vivado has properties. Above, we saw how to get the TOP property a
     SLR_INDEX           int     true       0
     STATUS              enum    true       FIXED 
 
-So, how to learn even what properties an object has?  The command above is one way.  
+So, how to learn even what properties an object has?  The command above is one way.  There are others which allow you to get the value of a specific property.  One example would be:
+
+    get_property LOC -of $c
+
+where c has been assigned to point to a specific cell.
 
 ### Filtering on Properties
 You can filter on properties when you use a command like "get_cells".  Here is one:
 
     get_pins * -filter {DIRECTION == IN && NAME !~ "*RESET*"}
 
-This will return all the pins whose direction is IN and whose name does NOT contain the reset substring in their NAME property.
+This will return all the pins whose direction is IN and whose name does NOT contain the substring RESET in their NAME property.
 
 ## Tcl and the Vivado GUI
 In order to fully understand the range of things you do you need to get a copy of [Vivado Design Suite Tcl Command Reference Guide (2019.1)](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug835-vivado-tcl-commands.pdf) and use it as your reference.
