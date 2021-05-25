@@ -1,4 +1,4 @@
-Vivado can be 100% controlled using Tcl from a command prompt.  This makes it possible to create scripts to do everything you may want to do.  This tutorial will help you get started.
+Vivado can be nearly 100% controlled using Tcl from a command prompt (probably 100% but there are some things we haven't yet figured out how to do in Tcl).  This makes it possible to create scripts to do just about everything you may want to do.  This tutorial will help you get started.
 
 There are lots of other references out htere you should learn to work with.  One is: [Vivado Design Suite Tcl Command Reference Guide (2019.1)](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug835-vivado-tcl-commands.pdf).
 
