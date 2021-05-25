@@ -31,7 +31,7 @@ Thus, you can work in whatever mode is mode comfortable.  DON'T FORGET - you can
 ## Compiling a Design
 Vivado has two modes of operation: project mode and non-project mode.  
   * Project mode is what you get when you open the GUI, selected Create New Project, add sources, etc.  You know a project was created this way when there is a .xpr file created and in the directory.
-  * Non-project mode is typically what you get when you just use Tcl commands to read and process HDL files.  
+  * Non-project mode is typically what you get when you just use Tcl commands to read, synthesize, and implement HDL files into bitstreams.  
 
 As mentioned above, you can run Vivado in non-GUI mode - non-project mode is what you get when you run Vivado this way and write scripts to create and compile your designs. However, as noted, you can always start and stop the GUI.
 
