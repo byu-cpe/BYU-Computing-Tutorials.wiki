@@ -98,7 +98,7 @@ Here is a basic compilation script which will compile all the HDL files in the c
     
         }
 
-To run this script from a Tcl command prompt, you first need to load it:
+To run this script from a Tcl command prompt, you first need to have put it into a file such as `basicCompile.tcl` in your directory.  Once running Vivado, you can load it from the Tcl console by typing:
 
     source basicCompile.tcl
 
