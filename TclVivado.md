@@ -284,14 +284,15 @@ You should also run the Vivado GUI and do some comparisons.  Examples follow.
 
 ### Cell Properties
   * Start the Vivado GUI (start_gui), click on the "Netlist Tab", expand list of cells, click on a cell, and see the window below that opens to show you all there is to know about that cell.
-  * In the Tcl Console figure out the Tcl commands to show you what the GUI is showing you.
+  * In the Tcl Console figure out the Tcl commands to show you what the GUI is showing you.  That is, print out the various cell properties.
 
 ![](images/Vivado1.png)
 
 ### Net Properties
-  * Repeat the above but for the nets in the design.
+  * Repeat the above but for the nets in the design.a
 
 ### Device Exploration 
+  * Make sure you have done "Open Implementation" for a design.  This will bring up a physical view of the FPGA with your design mapped to it. 
   * Click on the FPGA layout figure (right side of screen).
   * Whatever you clicked will show up where the cell properties window used to be.  It will probably be a clock region. Its properties will be displayed in the info window.
   * See how to access it and its properties using Tcl.
@@ -300,7 +301,8 @@ You should also run the Vivado GUI and do some comparisons.  Examples follow.
 ### Mixing Commands and GUI
   * Select a cell.  This can be done by clicking it in the netlist view.  Or, you can do it with Tcl commands: "select_objects [get_cells a*].
   * Choose "Fit Selection" from the View menu to zoom in on that cell.
-  * Can you find Tcl commands to do the equivalent?  At the time this was written you cannot control the viewport using Tcl.  Bummer.  So, you can select things and modify the design but you have to use the menus or keyboard shortcuts to zoom and pan around. Maybe someday they will change this.
+  * Can you find Tcl commands to do the equivalent?  At the time this was written we could not find a way to control the viewport using Tcl.  Bummer.  If not, you can select things and modify the design but you have to use the menus or keyboard shortcuts to zoom and pan around. Maybe someday they will change this.
+  * Zoom in and repeat the above with a tile, site, slice, or BEL.  That is click something, see it show up in the properties 
 
 ### Some Example Exercises
   1. Expand the print_cell_statistics Tcl procedure above to print additional information on the design.  If the cells are placed, print where they are placed.  If the nets are routed, print all the pips or wires that make them up.  Print other properties of the cell (the library cell they map to, their type, ...).
