@@ -92,7 +92,8 @@ Here is a basic compilation script which will compile all the HDL files in the c
         
         puts "All done..."
     
-        # You might want to close the project at this pint, but probably not
+        # You might want to close the project at this point, 
+        # but probably not since you may want to do things with the design.
         #close_project
     
         }
@@ -104,6 +105,8 @@ To run this script from a Tcl command prompt, you first need to load it:
 Then, you need to actually run it:
 
     compile mydesign
+
+NOTE: Vivado, when run, has the notion of a current directory where it is running from.  You do an `ls` from the Tcl console to see what files are in the current directory, a `cd` to change directories, and a `pwd` to see what directory you are in.  Keep that in mind as you work.
 
 ## A Simple Design Analyzer Script
 To illustrate some other functionality, here is a script which will print out a report on the currently open design. 
