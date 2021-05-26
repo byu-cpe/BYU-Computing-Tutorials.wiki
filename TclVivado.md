@@ -313,7 +313,7 @@ Now, experiment with mixing graphical and Tcl ways of doing various things.  Whe
 ### Some Example Self-Directed Exercises
   1. Expand the print_cell_statistics Tcl procedure above to print additional information on your design.  If the cells are placed, print where they are placed.  If the nets are routed, print all the pips or wires that make them up.  Print other properties of the cell (the library cell they map to, their type, ...).  The point of this is to see how much information you can glean from the Tcl interface about your design.  Could you actually print out a complete representation of the design (cells, nets, pins) using Tcl?  The answer is Yes - how close can you get to being able to do that.
   1. Write a script to print an analysis of the loaded device.  How many rows and columns does it have?  How many I/O pin locations?  How many I/O banks?  How many CLB tiles?  How many LUTs?  How many BRAM tiles or sites?  
-  1. Write a script to analyze a specific switchbox (an INT_L tile for example).  Print out the name of each wires in the switchbox and, for each wire, where its endpoints are located.  This will take some work to learn about how wires and their interconnections are represented in Vivado. 
+  1. Write a script to analyze a specific switchbox (an INT_L tile for example).  Print out the name of each wire in the tile and anything else interesting about it.
 
 
 ------------------------------------
